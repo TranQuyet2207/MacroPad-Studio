@@ -1,0 +1,717 @@
+{
+  "Version": 2,
+  "Profiles": [
+    {
+      "ID": "default",
+      "Name": "Default",
+      "Rules": [],
+      "Keys": [
+        {
+          "Name": "Copy",
+          "Icon": "copy",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+C"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Paste",
+          "Icon": "paste",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+V"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Mute",
+          "Icon": "mute",
+          "Tap": [
+            {
+              "Type": "mute",
+              "Value": ""
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Volume −",
+          "Icon": "down",
+          "Tap": [
+            {
+              "Type": "volDown",
+              "Value": ""
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Volume +",
+          "Icon": "up",
+          "Tap": [
+            {
+              "Type": "volUp",
+              "Value": ""
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        }
+      ]
+    },
+    {
+      "ID": "browser",
+      "Name": "Browser Default",
+      "Rules": [],
+      "Keys": [
+        {
+          "Name": "Copy",
+          "Icon": "copy",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+C"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Paste",
+          "Icon": "paste",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+V"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Mute",
+          "Icon": "mute",
+          "Tap": [
+            {
+              "Type": "mute",
+              "Value": ""
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Volume −",
+          "Icon": "down",
+          "Tap": [
+            {
+              "Type": "volDown",
+              "Value": ""
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Volume +",
+          "Icon": "up",
+          "Tap": [
+            {
+              "Type": "volUp",
+              "Value": ""
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        }
+      ]
+    },
+    {
+      "ID": "chatgpt",
+      "Name": "ChatGPT",
+      "Rules": [
+        "domain:chatgpt.com"
+      ],
+      "Keys": [
+        {
+          "Name": "New chat",
+          "Icon": "plus",
+          "Tap": [
+            {
+              "Type": "website",
+              "Value": "https://chatgpt.com/"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Copy",
+          "Icon": "copy",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+C"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Paste",
+          "Icon": "paste",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+V"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Search chats",
+          "Icon": "search",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+K"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Send",
+          "Icon": "send",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Enter"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        }
+      ]
+    },
+    {
+      "ID": "tinkercad",
+      "Name": "Tinkercad",
+      "Rules": [
+        "domain:tinkercad.com"
+      ],
+      "Keys": [
+        {
+          "Name": "Duplicate",
+          "Icon": "copy",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+D"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Group",
+          "Icon": "group",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+G"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Ungroup",
+          "Icon": "split",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+Shift+G"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Undo",
+          "Icon": "undo",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+Z"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Delete",
+          "Icon": "trash",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Delete"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        }
+      ]
+    },
+    {
+      "ID": "fusion",
+      "Name": "Fusion 360",
+      "Rules": [
+        "app:fusion360.exe",
+        "app:fusion.exe"
+      ],
+      "Keys": [
+        {
+          "Name": "Toolbox",
+          "Icon": "box",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "S"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Extrude",
+          "Icon": "box",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "E"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Measure",
+          "Icon": "rule",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "I"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Undo",
+          "Icon": "undo",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+Z"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Save",
+          "Icon": "save",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+S"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        }
+      ]
+    },
+    {
+      "ID": "arduino",
+      "Name": "Arduino IDE",
+      "Rules": [
+        "app:arduino ide.exe",
+        "app:arduino.exe"
+      ],
+      "Keys": [
+        {
+          "Name": "Verify",
+          "Icon": "check",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+R"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Upload",
+          "Icon": "upArrow",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+U"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Serial monitor",
+          "Icon": "terminal",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+Shift+M"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Format",
+          "Icon": "lines",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+T"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Save",
+          "Icon": "save",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+S"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        }
+      ]
+    },
+    {
+      "ID": "youtube",
+      "Name": "YouTube",
+      "Rules": [
+        "domain:youtube.com"
+      ],
+      "Keys": [
+        {
+          "Name": "Previous",
+          "Icon": "prev",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Shift+P"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Play / Pause",
+          "Icon": "play",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "K"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Next",
+          "Icon": "next",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Shift+N"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Volume −",
+          "Icon": "down",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Down"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Volume +",
+          "Icon": "up",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Up"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        }
+      ]
+    },
+    {
+      "ID": "vscode",
+      "Name": "VS Code",
+      "Rules": [
+        "app:code.exe"
+      ],
+      "Keys": [
+        {
+          "Name": "Run",
+          "Icon": "play",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+F5"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Terminal",
+          "Icon": "terminal",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+`"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Comment",
+          "Icon": "code",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+/"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Format",
+          "Icon": "lines",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Shift+Alt+F"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Save",
+          "Icon": "save",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+S"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        }
+      ]
+    },
+    {
+      "ID": "dev",
+      "Name": "Development",
+      "Rules": [
+        "domain:github.com"
+      ],
+      "Keys": [
+        {
+          "Name": "Copy",
+          "Icon": "copy",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+C"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Paste",
+          "Icon": "paste",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+V"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Find",
+          "Icon": "search",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+F"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Back",
+          "Icon": "undo",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Alt+Left"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        },
+        {
+          "Name": "Reload",
+          "Icon": "refresh",
+          "Tap": [
+            {
+              "Type": "key",
+              "Value": "Ctrl+R"
+            }
+          ],
+          "Long": [],
+          "Double": [],
+          "HoldMS": 550,
+          "RepeatMS": 0
+        }
+      ]
+    }
+  ],
+  "Port": "",
+  "Locked": "",
+  "Theme": "light"
+}

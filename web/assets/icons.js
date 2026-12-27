@@ -1,0 +1,50 @@
+const paths = {
+  device: "M3 5h18v14H3z M7 10h.1m5 0h.1m5 0h.1M7 14h.1m5 0h.1m5 0h.1",
+  profiles: "m2 8 10-5 10 5-10 5z M2 12l10 5 10-5M2 16l10 5 10-5",
+  actions: "M14 2 4 14h7l-1 8 10-12h-7z",
+  settings:
+    "M4 6h5m4 0h7M4 12h11m4 0h1M4 18h2m4 0h10M9 4h4v4H9zM15 10h4v4h-4zM6 16h4v4H6z",
+  diagnostics: "M2 12h5l3-9 4 18 3-9h5",
+  sun: "M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10 M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1 1m14 14 1 1M4 20l1-1M19 5l1-1",
+  moon: "M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11",
+  copy: "M9 9h11v12H9zM15 6V3H4v12h2",
+  paste: "M8 5H5v16h14V5h-3M9 3h6v4H9zM9 12h6M9 16h4",
+  power: "M12 2v9M6.5 5a9 9 0 1 0 11 0",
+  mute: "M12 4 6 9H3v6h3l6 5zM16 10l5 5m0-5-5 5",
+  down: "M12 4 6 9H3v6h3l6 5zM17 12h5",
+  up: "M12 4 6 9H3v6h3l6 5zM16 12h6m-3-3v6",
+  save: "M4 3h13l4 4v14H4zM8 3v6h8V3M8 21v-8h9v8",
+  undo: "M9 5 3 11l6 6M3 11h11q7 0 7 8",
+  redo: "M15 5l6 6-6 6m6-6H10q-7 0-7 8",
+  lock: "M5 10h14v11H5zM8 10V7a4 4 0 1 1 8 0v3M12 15v2",
+  check: "m4 12 5 5L20 6",
+  plus: "M12 4v16M4 12h16",
+  search: "M11 3a8 8 0 1 1 0 16 8 8 0 1 1 0-16M17 17l5 5",
+  send: "m3 3 19 9-19 9 3-9zM6 12h15",
+  group: "M3 3h12v12H3zM9 9h12v12H9z",
+  split: "M3 3h7v7H3zM14 14h7v7h-7z",
+  trash: "M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7",
+  box: "m3 7 9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10",
+  rule: "m2 16 14-14 6 6L8 22zM7 11l3 3m1-7 3 3m1-7 3 3",
+  terminal: "m4 6 6 6-6 6m9 0h7",
+  code: "m7 6-6 6 6 6m10-12 6 6-6 6M14 4l-4 16",
+  lines: "M4 5h16M4 10h11M4 15h16M4 20h8",
+  upArrow: "M12 17V3m-6 6 6-6 6 6M4 17v4h16v-4",
+  download: "M12 3v14m-6-6 6 6 6-6M4 17v4h16v-4",
+  play: "M6 4v16l14-8z",
+  pause: "M8 5v14M16 5v14",
+  next: "M4 5v14l12-7zM20 5v14",
+  prev: "M20 5v14L8 12zM4 5v14",
+  refresh: "M20 11a8 8 0 1 0-2 7M20 5v6h-6",
+  usb: "M12 20V3m-3 3 3-4 3 4M5 8v4l7 5m7-8v5l-7 4M4 7h2v2H4zM18 7h2v2h-2zM12 20a1 1 0 1 0 .01 0",
+  globe:
+    "M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M2 12h20M12 2q-9 10 0 20 9-10 0-20",
+  folder: "M3 5h7l2 3h9v12H3z",
+  clock: "M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 6v6l4 2",
+  text: "M5 7V4h14v3m-7-3v16m-4 0h8",
+};
+export const icons = Object.keys(paths);
+export const icon = (n) =>
+  '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="' +
+  (Object.hasOwn(paths, n) ? paths[n] : paths.device) +
+  '"/></svg>';

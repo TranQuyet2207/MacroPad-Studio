@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "MacroPad Studio",
+  "version": "2.0.0",
+  "description": "Use the active tab for local MacroPad profiles.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAoJeTotHofshLx9v4+mPF1JhU9p3BL9+S1xiXrmSVt12aV1Fvcg7KGr20ZS+fxV3nEQ9uQswLfHM/BF/ZxbHGDLw//MJIGaS2FaJ3vDm4uM8Zg6asBJXVO+qNW8m9Ko39TIuEYtd++GUQlVGeeg7nRin+u/GnPZGJG6L07JT9bdFNg/qOpei2LkTe1PI1Yln0d0k6ycX52EIDFqcDfy7rVQtvvLGfcixn0pZKJaK/20JgbTEsMo7lR9uWbth5/r0gDeZdpKook3Hxw2eB+l+P0RaxHJocIDktgT+1mVY3rYZnkl4vkEteaH1CY/qPg3ufooPKZjGPh87sTnMisbqP+QIDAQAB",
+  "permissions": [
+    "tabs",
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  }
+}

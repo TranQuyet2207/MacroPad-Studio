@@ -1,0 +1,43 @@
+Sketch uses 242194 bytes (18%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 14060 bytes (4%) of dynamic memory, leaving 313620 bytes for local variables. Maximum is 327680 bytes.
+Firmware simulation OK
+=== RUN   TestSwitch
+--- PASS: TestSwitch (0.01s)
+=== RUN   TestSW1Policy
+--- PASS: TestSW1Policy (0.00s)
+=== RUN   TestProtocol
+--- PASS: TestProtocol (0.00s)
+=== RUN   TestGestures
+--- PASS: TestGestures (0.00s)
+=== RUN   TestValidation
+--- PASS: TestValidation (0.01s)
+=== RUN   TestStorageAndSafety
+--- PASS: TestStorageAndSafety (0.02s)
+=== RUN   TestHTTPIsolation
+--- PASS: TestHTTPIsolation (0.00s)
+=== RUN   TestReconnectGuards
+--- PASS: TestReconnectGuards (0.00s)
+=== RUN   TestFirmwareToHost
+--- PASS: TestFirmwareToHost (0.00s)
+PASS
+ok  	studio	1.062s
+?   	studio/desktop/context	[no test files]
+?   	studio/desktop/device	[no test files]
+?   	studio/desktop/engine	[no test files]
+?   	studio/desktop/localapi	[no test files]
+?   	studio/desktop/platform	[no test files]
+?   	studio/desktop/profiles	[no test files]
+MacroPadStudio.exe: PE32+ executable for MS Windows 6.01 (GUI), x86-64, 9 sections
+OK: extension ID, simulated Chrome and Edge events, privacy, reconnect
+OK: Chromium + local API, JSON, controls, reload, safe mode, native stdio, timeout, responsive
+bin/MacroPadStudio.exe: go1.25.5
+	path	studio
+	mod	studio	(devel)	
+	dep	golang.org/x/sys	v0.35.0	
+	build	-buildmode=exe
+	build	-compiler=gc
+	build	-trimpath=true
+	build	CGO_ENABLED=0
+	build	GOARCH=amd64
+	build	GOOS=windows
+	build	GOAMD64=v1

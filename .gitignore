@@ -1,0 +1,12 @@
+/.idea/
+/.vscode/
+*.log
+*.tmp
+*.test.exe
+__pycache__/
+config.json
+config.json.bak
+bridge.token
+mode
+/firmware/build/
+/dist/
